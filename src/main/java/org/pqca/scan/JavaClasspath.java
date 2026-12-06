@@ -42,7 +42,7 @@ public record JavaClasspath(@Nonnull List<Path> jars, @Nonnull List<Path> classD
     private Builder() {}
 
     @Nonnull
-    public Builder root(@Nonnull Path root) {
+    public Builder jars(@Nonnull Path root) {
       sources.add(new Source(root, KNOWN_ARCHIVES, false, false));
       return this;
     }
